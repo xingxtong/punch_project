@@ -1,0 +1,37 @@
+# ==== Maven 构建产物 ====
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# ==== Java 编译产物 ====
+*.class
+*.jar
+*.war
+
+# ==== IntelliJ IDEA（你用的IDE） ====
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ==== Eclipse（如果用的话） ====
+.classpath
+.project
+.settings/
+
+# ==== VS Code（如果用的话） ====
+.vscode/
+
+# ==== 操作系统生成的文件 ====
+.DS_Store      # macOS
+Thumbs.db      # Windows
+
+# ==== 日志文件 ====
+*.log
+
+#====配置文件====
+*.properties
